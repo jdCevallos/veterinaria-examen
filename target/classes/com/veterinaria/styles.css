@@ -1,0 +1,54 @@
+.root {
+  /* Fondo general con degradado suave */
+  -fx-background-color: linear-gradient(to bottom, #f4f6f7, #e8f6f3);
+}
+
+.header-title {
+  -fx-font-size: 20px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #2e86c1; /* 👈 color del texto del título */
+}
+
+.header-bar {
+  -fx-background-color: #850303; /* 👈 color del fondo del header */
+  -fx-padding: 10;
+}
+
+/* Botones */
+.btn-guardar {
+  -fx-background-color: #2e86c1; /* Azul moderno */
+  -fx-text-fill: white;
+  -fx-font-weight: bold;
+  -fx-background-radius: 6;
+  -fx-padding: 8 20;
+}
+.btn-guardar:hover {
+  -fx-background-color: #1b4f72; /* Azul más oscuro al pasar el mouse */
+}
+
+.btn-limpiar {
+  -fx-background-color: #a6acaf; /* Gris elegante */
+  -fx-text-fill: white;
+  -fx-font-weight: bold;
+  -fx-background-radius: 6;
+  -fx-padding: 8 20;
+}
+.btn-limpiar:hover {
+  -fx-background-color: #7b7d7d; /* Gris más intenso */
+}
+
+/* Etiquetas y campos */
+.label {
+  -fx-font-size: 14px;
+  -fx-text-fill: #681209; /* Gris oscuro para mejor legibilidad */
+}
+
+.text-field {
+  -fx-border-color: #d5dbdb;
+  -fx-border-radius: 5;
+  -fx-padding: 6;
+  -fx-background-color: #ffffff; /* Fondo blanco limpio */
+}
+.text-field:focused {
+  -fx-border-color: #2e86c1; /* Azul moderno al enfocarse */
+}
